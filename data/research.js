@@ -54,7 +54,7 @@ const RESEARCH_GROUPS = [
           { label: "Poster · SANS 2026 (vehicles)", href: "assets/posters/SANS26_poster.pdf" },
           { label: "Poster · SNE 2025 (vehicles)", href: "assets/posters/hakimi_poster_sne250925.pdf" },
           { label: "Poster · SNE 2025 (movie ISC)", href: "assets/posters/SNE_isc_25.pdf" },
-          { label: "Poster · BAAS 2025 (facial features)", href: "assets/posters/baas2025_facial_features.pdf" }
+          { label: "Poster · BAAS 2025 (fund investment)", href: "assets/posters/baas2025_facial_features.pdf" }
         ]
       }
     ]

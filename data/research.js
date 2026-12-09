@@ -51,8 +51,8 @@ const RESEARCH_GROUPS = [
         tags: ["AFNI", "FSL FLIRT", "Hierarchical regression", "Cross-validated classification",
                "Parametric modulators", "ARIMA", "Out-of-sample forecasting"],
         links: [
-          { label: "Poster · SANS 2026 (vehicles)", href: "assets/posters/SANS26_poster.pdf" },
-          { label: "Poster · SNE 2025 (vehicles)", href: "assets/posters/hakimi_poster_sne250925.pdf" },
+          { label: "Poster · SANS 2026 (vehicle choice & price)", href: "assets/posters/SANS26_poster.pdf" },
+          { label: "Poster · SNE 2025 (vehicle demand forecasting)", href: "assets/posters/hakimi_poster_sne250925.pdf" },
           { label: "Poster · SNE 2025 (movie ISC)", href: "assets/posters/SNE_isc_25.pdf" },
           { label: "Poster · BAAS 2025 (fund investment)", href: "assets/posters/baas2025_facial_features.pdf" }
         ]

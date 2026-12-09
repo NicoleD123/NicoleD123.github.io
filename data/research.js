@@ -36,7 +36,9 @@ const RESEARCH_GROUPS = [
         ],
         tags: ["AFNI", "Hierarchical regression", "Parametric modulation", "Neurosynth",
                "Sentiment analysis", "LLM-based annotation"],
-        links: []
+        links: [
+          { label: "Poster · SNE 2026", href: "assets/posters/affpost_sne2026.pdf" }
+        ]
       },
       {
         title: "Neural responses and aggregate demand",
@@ -48,7 +50,12 @@ const RESEARCH_GROUPS = [
         ],
         tags: ["AFNI", "FSL FLIRT", "Hierarchical regression", "Cross-validated classification",
                "Parametric modulators", "ARIMA", "Out-of-sample forecasting"],
-        links: []
+        links: [
+          { label: "Poster · SANS 2026 (vehicles)", href: "assets/posters/SANS26_poster.pdf" },
+          { label: "Poster · SNE 2025 (vehicles)", href: "assets/posters/hakimi_poster_sne250925.pdf" },
+          { label: "Poster · SNE 2025 (movie ISC)", href: "assets/posters/SNE_isc_25.pdf" },
+          { label: "Poster · BAAS 2025 (facial features)", href: "assets/posters/baas2025_facial_features.pdf" }
+        ]
       }
     ]
   },
@@ -69,7 +76,9 @@ const RESEARCH_GROUPS = [
           "The boundaries in this study were neutral shifts in context. Related work shows that arousal at such boundaries is consistently linked to separating adjacent memories, whereas the effects of valence are asymmetric: negative shifts tend to separate events, while positive shifts can bind them together. Reappraisal can also create boundaries of its own. I hope to explore these topics further."
         ],
         tags: ["EEG", "ERP (P3)", "Single-trial regression"],
-        links: []
+        links: [
+          { label: "Poster · NEURON 2024", href: "assets/posters/Nicole_Jordan_NEURON_Poster.pdf" }
+        ]
       },
       {
         title: "A neural signature of emotion regulation, and what it represents",

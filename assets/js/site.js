@@ -243,7 +243,12 @@
 
       if (p.links && p.links.length) {
         const div = el("div", { className: "project-links" });
-        p.links.forEach((l) => div.append(el("a", { href: l.href, textContent: l.label })));
+        p.links.forEach((l) => {
+          const a = el("a", { href: l.href, textContent: l.label });
+          // open PDFs and external links in a new tab so visitors stay on the page
+          if (/^https?:/.test(l.href) || /\.pdf$/i.test(l.href)) { a.target = "_blank"; a.rel = "noopener"; }
+          div.append(a);
+        });
         art.append(div);
       }
 

@@ -168,15 +168,20 @@
       const figNotes = [].concat(RESEARCH_FIGURE.note || []);
       if (RESEARCH_FIGURE.caption || figNotes.length) {
         const cap = el("figcaption");
-        if (RESEARCH_FIGURE.caption) {
-          cap.append(el("p", { className: "framework-caption", textContent: RESEARCH_FIGURE.caption }));
-        }
-        // Note paragraphs after the caption (may contain links): collapsed in a <details>
         if (figNotes.length) {
+          // Caption and the "Read more" toggle sit on one line (the <summary>);
+          // the note paragraphs (may contain links) expand below it.
           const more = el("details", { className: "framework-more" });
-          more.append(el("summary", { textContent: RESEARCH_FIGURE.noteLabel || "Read more" }));
+          const sum = el("summary");
+          if (RESEARCH_FIGURE.caption) {
+            sum.append(el("span", { className: "framework-caption", textContent: RESEARCH_FIGURE.caption }));
+          }
+          sum.append(el("span", { className: "framework-toggle", textContent: RESEARCH_FIGURE.noteLabel || "Read more" }));
+          more.append(sum);
           figNotes.forEach((n) => more.append(el("p", { className: "framework-note", innerHTML: n })));
           cap.append(more);
+        } else {
+          cap.append(el("p", { className: "framework-caption", textContent: RESEARCH_FIGURE.caption }));
         }
         fig.append(cap);
       }

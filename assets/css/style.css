@@ -314,7 +314,7 @@ p:last-child { margin-bottom: 0; }
 
 /* 研究框架图：白底线稿，深色模式下也保持白底并稍微压一点亮度 */
 .framework {
-  margin: 0 0 48px;
+  margin: 0 0 28px;
 }
 .framework img {
   width: 100%;
@@ -332,24 +332,26 @@ p:last-child { margin-bottom: 0; }
 .framework figcaption p { margin: 0 0 .75em; max-width: 82ch; }
 .framework figcaption p:last-child { margin-bottom: 0; }
 
-/* Collapsible note under the framework caption */
+/* Caption line with an inline "Read more" toggle; the note expands below */
 .framework-more > summary {
-  display: inline-flex;
-  align-items: baseline;
-  gap: 6px;
-  color: var(--accent);
+  display: block;
   cursor: pointer;
   list-style: none;
 }
 .framework-more > summary::-webkit-details-marker { display: none; }
-.framework-more > summary::before {
+.framework-toggle {
+  color: var(--accent);
+  margin-left: 12px;
+  white-space: nowrap;
+}
+.framework-toggle::before {
   content: "+";
   font-family: var(--sans);
-  width: .7em;
   color: var(--faint);
+  margin-right: 5px;
 }
-.framework-more[open] > summary::before { content: "\2212"; }
-.framework-more > summary:hover { text-decoration: underline; text-underline-offset: 3px; }
+.framework-more[open] .framework-toggle::before { content: "\2212"; }
+.framework-more > summary:hover .framework-toggle { text-decoration: underline; text-underline-offset: 3px; }
 .framework-more > summary:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 3px;

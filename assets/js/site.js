@@ -171,8 +171,13 @@
         if (RESEARCH_FIGURE.caption) {
           cap.append(el("p", { className: "framework-caption", textContent: RESEARCH_FIGURE.caption }));
         }
-        // 图注后面的说明段落（可含链接），字体与图注一致
-        figNotes.forEach((n) => cap.append(el("p", { className: "framework-note", innerHTML: n })));
+        // Note paragraphs after the caption (may contain links): collapsed in a <details>
+        if (figNotes.length) {
+          const more = el("details", { className: "framework-more" });
+          more.append(el("summary", { textContent: RESEARCH_FIGURE.noteLabel || "Read more" }));
+          figNotes.forEach((n) => more.append(el("p", { className: "framework-note", innerHTML: n })));
+          cap.append(more);
+        }
         fig.append(cap);
       }
       figHost.append(fig);

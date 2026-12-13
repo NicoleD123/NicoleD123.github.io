@@ -14,9 +14,11 @@ const RESEARCH_FIGURE = {
        "surrounded by decisions and behavior, affect–cognition interactions, " +
        "neural representation of affective experience, and fMRI methods and statistical modeling",
   caption: "My research interest road map — still taking shape as I am exploring ;)",
-  // 图注后面的说明段落，字体与图注一致。可以写链接；多段就写成数组。
+  // Label of the collapsible toggle shown right after the caption.
+  noteLabel: "Read more",
+  // Collapsed by default; may contain links. Use an array for several paragraphs.
   note:
-    "One idea I like, the difference between research interests and research identity, comes from Richard Hamming’s <a href=\"https://gwern.net/doc/science/1986-hamming\" target=\"_blank\" rel=\"noopener\"><em>You and Your Research</em></a>. Topics change over a career, but what stays stable is the kind of question I am drawn to. For me, that is mechanism, and I enjoy using neuroimaging to get at it. Affect is where I look because it links cognition to decision-making, acts both as a state and as a modifier of other systems, and sits where subjective experience meets observable mechanism."
+    "One idea I like, the difference between research interests and research identity, is inspired by Richard Hamming’s <a href=\"https://gwern.net/doc/science/1986-hamming\" target=\"_blank\" rel=\"noopener\"><em>You and Your Research</em></a>. Topics change over a career, but what stays stable is the kind of question I am drawn to: for me, questions of neural mechanism. Affect is where I look because it links cognition to decision-making, acts both as a state and as a modifier of other systems, and sits where subjective experience meets measurable neural activity."
 };
 
 const RESEARCH_GROUPS = [

@@ -331,6 +331,31 @@ p:last-child { margin-bottom: 0; }
 /* 图注 + 后面的说明段落：同一字号、同一颜色；82ch ≈ 正文栏宽 */
 .framework figcaption p { margin: 0 0 .75em; max-width: 82ch; }
 .framework figcaption p:last-child { margin-bottom: 0; }
+
+/* Collapsible note under the framework caption */
+.framework-more > summary {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 6px;
+  color: var(--accent);
+  cursor: pointer;
+  list-style: none;
+}
+.framework-more > summary::-webkit-details-marker { display: none; }
+.framework-more > summary::before {
+  content: "+";
+  font-family: var(--sans);
+  width: .7em;
+  color: var(--faint);
+}
+.framework-more[open] > summary::before { content: "\2212"; }
+.framework-more > summary:hover { text-decoration: underline; text-underline-offset: 3px; }
+.framework-more > summary:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+.framework-more[open] > summary { margin-bottom: .6em; }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) .framework img { filter: brightness(.9); }
 }
